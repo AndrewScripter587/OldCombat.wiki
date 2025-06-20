@@ -11,7 +11,9 @@ Currently, there is 1 compatibility patch in the pack at this time:
 
 ## Sword Blocking Patch
 
-This patch allows bedrock players to use Sword Blocking by giving them a shield in their offhand that acts the same as a sword in terms of blocking mechanics, allowing the player to block.  
+Update: Bedrock clients can block without this now as of 1.21.90 or, latest geyser not sure which, by pressing use item/place block. Doesn’t visually block, but it works like blocking does. However, just like any sort of item using that the client doesn’t know it can do, the effects of blocking don’t happen until after the server tells the client it should be blocking, which is mainly ping dependent. It is recommended to use this method of blocking over using this compatibility tool as it is more stable than this.
+
+This patch allows bedrock players to use Sword Blocking by giving them a shield in their offhand that acts the same as a sword in terms of blocking mechanics, allowing the player to block like they would with a shield, by sneaking.
 
 When the shield is given, all the information about the previous item in the offhand slot is stored in the shield’s custom data, including the item’s id, count, and components. When a bedrock player no longer holds a sword on their mainhand, the item that was originally in the offhand, if any, before the shield was given will be restored.
 
