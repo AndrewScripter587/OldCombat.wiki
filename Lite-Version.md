@@ -1,5 +1,5 @@
 # Lite Version
-The Lite and Ultra-Lite versions of Old Combat are versions of the datapack that are downsized, dropping features for performance and more stability (and a smaller file size, but this is a datapack, that doesn't really matter because datapacks aren't large enough to have their file size matter). Lite is recommended for servers or computers with weaker hardware and/or RAM/CPU limits, and for people who don't really care about customizing the pack.
+The Lite version of Old Combat is a version of the datapack that is very downsized, dropping features for performance and more stability (and a smaller file size, but this is a datapack, that doesn't really matter because datapacks aren't large enough to have their file size matter). Lite is recommended for servers or computers with weaker hardware and/or RAM/CPU limits, and for people who don't really care about customizing the pack.
 
 Several features are removed, such as:
 - Disable Sprinting
@@ -54,3 +54,4 @@ Congrats, you did it! now add the newly built pack to a world.
 
 If you for some reason want to keep the features Lite removes, but not keep the features Ultra-Lite removes, follow the same steps as turning Ultra-Lite on, except set `lite_compile` to false while keeping `ultralite` true.
 Congrats, you're weird now.
+Note: Doing this will not replace the config options for features that ultralite removes with the "Unavailable" text mentioned above.
