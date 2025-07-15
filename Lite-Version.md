@@ -20,8 +20,7 @@ Hovering over it will show what would be there if you weren't using lite, as wel
 ## Ultra-Lite
 The Ultra-Lite version is the exact same, except also cuts out more features, mainly ones that iterate through multiple slots of a player inventory (that weren't already removed by Lite), such as old tooltips.
 
-### Ultra-Lite without the Lite
-If you for whatever reason want to only disable the features Ultra-Lite disables, without disabling the ones Lite disables, you'll have to set `ultralite` to true and `lite_compile` to false. To do so, do the following:
+If you want to enable Ultra-Lite, you'll have to set `ultralite` to true in the datapack code. To do so, do the following:
 1. Open src/oldcombat.mcb in the text editor or code editor of your choice
 2. find the following lines of code:
 ``` js
@@ -30,7 +29,7 @@ If you for whatever reason want to only disable the features Ultra-Lite disables
 ```
 (either line can have true or false in it, both are false in this example)
 
-3. Set `ultralite` to true and set `lite_compile` to false (if it isn't already)
+3. Set both `ultralite` and `lite_compile` to true
 
 Next, we need to install MC-Build. If you already have MC-Build installed, skip to step 8. To do this, we need to do stuff with node.js and the command line.
 
@@ -50,3 +49,8 @@ Next, we build the datapack.
 11. (Optional) compress the data directory and pack.mcmeta into a zip file for easier movement.
 
 Congrats, you did it! now add the newly built pack to a world.
+
+### Ultra-Lite without the Lite
+
+If you for some reason want to keep the features Lite removes, but not keep the features Ultra-Lite removes, follow the same steps as turning Ultra-Lite on, except set `lite_compile` to false while keeping `ultralite` true.
+Congrats, you're weird now.
